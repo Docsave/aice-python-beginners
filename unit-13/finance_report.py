@@ -6,7 +6,8 @@ expenses = [45000, 30000, 25000, 15000]
 total_expenses = sum(expenses)
 average_expenses = total_expenses / len(expenses)
 
-savings = capital * (1 + rate) ** years
+import math
+savings = capital * math.pow(1 + rate, years)
 interest_earned = savings - capital
 
 # Report
@@ -16,7 +17,6 @@ print(f"Average Expenses: NGN{average_expenses:,.2f}")
 print(f"Savings: NGN{savings:,.2f}")
 print(f"Interest Earned: NGN{interest_earned:,.2f}")
 print(f"Investment grows to: NGN{savings:.2f}")
-
 
 
 
