@@ -13,7 +13,8 @@ print(scores[0:3])
 #printing last 3 items
 print(scores[3:])
 
-#printing a reverse copy
-scores.sort()
+
 print(scores)
+#printing a reverse copy
+print(scores[::-1])
 
